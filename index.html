@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="main-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustafa ElSiddig | Solutions Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #3b82f6; }
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.05); }
+        .hero-bg { background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, rgba(2, 6, 23, 1) 85%); }
+        .lang-en { display: none; }
+        .project-card:hover img { transform: scale(1.05); }
+        .btn-gradient { background: linear-gradient(90deg, #3b82f6, #2563eb); }
+    </style>
+</head>
+<body class="bg-[#020617] text-slate-100">
+
+    <nav class="fixed w-full z-[100] p-6">
+        <div class="max-w-6xl mx-auto glass rounded-2xl p-4 flex justify-between items-center shadow-2xl">
+            <div class="font-bold text-xl tracking-tighter">MUSTAFA <span class="text-blue-500 uppercase">ELSIDDIG</span></div>
+            <div class="flex items-center gap-4">
+                <a href="https://drive.google.com/file/d/16nzwA6CTMUMOlrh0vJMcpuhezuUVqBN9/view?usp=drivesdk" target="_blank" class="hidden md:block border border-blue-500 text-blue-500 px-4 py-2 rounded-xl text-sm font-bold hover:bg-blue-500 hover:text-white transition">
+                    <span class="lang-ar">تحميل الـ CV</span>
+                    <span class="lang-en">Download CV</span>
+                </a>
+                <button onclick="toggleLanguage()" id="langBtn" class="bg-slate-800 px-4 py-2 rounded-xl text-sm font-bold border border-slate-700 hover:bg-slate-700 transition">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center hero-bg px-6 text-center pt-20">
+        <div class="max-w-4xl">
+            <div class="inline-block px-4 py-1 rounded-full border border-blue-500/30 text-blue-400 text-xs mb-6 uppercase tracking-widest font-bold">Solutions Architect & AI Developer</div>
+            <h1 class="text-5xl md:text-8xl font-bold mb-8 leading-tight">
+                <span class="lang-ar font-bold">مصطفى الصديق</span>
+                <span class="lang-en font-bold">Mustafa ElSiddig</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-2xl mb-10 leading-relaxed lang-ar">مهندس حلول أتمتة، أقوم بتحليل تعقيدات العمل وتحويلها إلى أنظمة ذكية توفر الوقت والجهد.</p>
+            <p class="text-slate-400 text-lg md:text-2xl mb-10 leading-relaxed lang-en">Solutions Engineer, analyzing business complexities and transforming them into smart systems that save time and effort.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#portfolio" class="btn-gradient px-8 py-4 rounded-2xl font-bold shadow-lg shadow-blue-500/20 hover:scale-105 transition">
+                    <span class="lang-ar">استعراض كتالوج الأعمال</span>
+                    <span class="lang-en">Browse Portfolio</span>
+                </a>
+                <a href="https://wa.me/249124819460" class="glass px-8 py-4 rounded-2xl font-bold hover:bg-white/5 transition">
+                    <span class="lang-ar">ابدأ مشروعك الآن</span>
+                    <span class="lang-en">Start Your Project</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 px-6 bg-slate-900/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 lang-ar">كتالوج الأعمال المميزة</h2>
+                <h2 class="text-4xl font-bold mb-4 lang-en">Featured Work Gallery</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card glass rounded-[2.5rem] overflow-hidden group transition duration-500 border border-white/5">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.ibb.co/fYsYy2Wd/image.png" class="w-full h-full object-cover transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#020617] to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-blue-500 text-xs font-bold uppercase tracking-widest">Automation System</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-ar">نظام أتمتة متكامل</h3>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-en">Integrated Automation System</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-ar">تحويل العمليات اليدوية إلى مسارات عمل رقمية ذكية.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-en">Transforming manual processes into smart digital workflows.</p>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-[2.5rem] overflow-hidden group transition duration-500 border border-white/5">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.ibb.co/XNbQjw7/image.png" class="w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <span class="text-emerald-500 text-xs font-bold uppercase tracking-widest">AI Intelligence</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-ar">تطوير موظف ذكي</h3>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-en">AI Agent Development</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-ar">أنظمة تعتمد على الذكاء الاصطناعي لفهم سياق الأعمال.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-en">AI-based systems for understanding business contexts.</p>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-[2.5rem] overflow-hidden group transition duration-500 border border-white/5">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.ibb.co/xqZYf0Sp/image.png" class="w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <span class="text-purple-500 text-xs font-bold uppercase tracking-widest">Data Management</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-ar">إدارة البيانات الذكية</h3>
+                        <h3 class="text-xl font-bold mt-2 mb-3 lang-en">Smart Data Management</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-ar">حلول لفرز وتحليل البيانات الضخمة بدقة عالية.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-en">Solutions for sorting and analyzing big data with high accuracy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto flex flex-col items-center">
+            <h2 class="text-3xl font-bold mb-10 lang-ar">تواصل معي مباشرة</h2>
+            <h2 class="text-3xl font-bold mb-10 lang-en">Direct Contact</h2>
+            
+            <div class="flex flex-wrap justify-center gap-6 mb-16">
+                <a href="https://wa.me/249124819460" class="w-14 h-14 glass rounded-2xl flex items-center justify-center hover:bg-green-500 transition duration-500">WA</a>
+                <a href="mailto:MustafaSiddig989@gmail.com" class="w-14 h-14 glass rounded-2xl flex items-center justify-center hover:bg-blue-500 transition duration-500">@</a>
+                <a href="https://www.facebook.com/profile.php?id=100072085056656" class="w-14 h-14 glass rounded-2xl flex items-center justify-center hover:bg-blue-700 transition duration-500">FB</a>
+                <a href="https://www.instagram.com/mustafa_siddig.37" class="w-14 h-14 glass rounded-2xl flex items-center justify-center hover:bg-pink-600 transition duration-500">IG</a>
+            </div>
+            
+            <p class="text-slate-600 font-mono text-sm tracking-widest">© 2026 MUSTAFA ELSIDDIG | ENGINEERED SOLUTIONS</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'ar';
+        function toggleLanguage() {
+            const htmlTag = document.getElementById('main-html');
+            const arElements = document.querySelectorAll('.lang-ar');
+            const enElements = document.querySelectorAll('.lang-en');
+            const btn = document.getElementById('langBtn');
+
+            if (currentLang === 'ar') {
+                htmlTag.dir = 'ltr';
+                htmlTag.lang = 'en';
+                arElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'block');
+                btn.innerText = 'AR';
+                currentLang = 'en';
+            } else {
+                htmlTag.dir = 'rtl';
+                htmlTag.lang = 'ar';
+                arElements.forEach(el => el.style.display = 'block');
+                enElements.forEach(el => el.style.display = 'none');
+                btn.innerText = 'EN';
+                currentLang = 'ar';
+            }
+        }
+    </script>
+</body>
+</html>
